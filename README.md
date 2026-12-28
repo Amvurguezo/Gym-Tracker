@@ -45,7 +45,7 @@ Si otra persona quiere usar el botón **GUARDAR EN GOOGLE DRIVE** para respaldar
 3. Borrar el contenido inicial y pegar este código:
 
 
-<!--
+
 ```javascript
 function doPost(e) {
   try {
@@ -74,44 +74,32 @@ function doPost(e) {
       .setMimeType(ContentService.MimeType.JSON);
   }
 }
--->
 
 
+```
 1. Guardar el proyecto (icono de disquete o Ctrl + S).
 
 Paso 2: Publicarlo como Aplicación Web
-Hacer clic en Implementar → Nueva implementación.
-
-En el icono de engranaje junto a Seleccionar tipo, elegir Aplicación web.
-
-Configurar:
-
-Ejecutar como: Yo
-
-Quién tiene acceso: Cualquier persona
-
-Hacer clic en Implementar, autorizar los permisos de acceso a Google Drive y copiar la URL generada (debe empezar por https://script.google.com/macros/s/ y terminar en /exec).
+1. Hacer clic en Implementar → Nueva implementación.
+2. En el icono de engranaje junto a Seleccionar tipo, elegir Aplicación web.
+3. Configurar:
+  - Ejecutar como: Yo
+  - Quién tiene acceso: Cualquier persona
+4. Hacer clic en Implementar, autorizar los permisos de acceso a Google Drive y copiar la URL generada (debe empezar por https://script.google.com/macros/s/ y terminar en /exec).
 
 Paso 3: Conectar la URL en GymDS Tracker
-Abrir la aplicación en el navegador del celular o tablet.
-
-Tocar el botón RESPALDO / DRIVE en la pantalla de inicio.
-
-Pegar la URL /exec propia en el campo URL de tu Drive (Google Apps Script /exec).
-
-Pulsar GUARDAR URL (queda almacenada únicamente en ese dispositivo).
-
-Listo: cada vez que se pulse GUARDAR EN GOOGLE DRIVE, los datos se guardarán en la carpeta GymDS Tracker - Respaldos dentro del Drive de esa persona.
+1. Abrir la aplicación en el navegador del celular o tablet.
+2. Tocar el botón RESPALDO / DRIVE en la pantalla de inicio.
+3. Pegar la URL /exec propia en el campo URL de tu Drive (Google Apps Script /exec).
+4. Pulsar GUARDAR URL (queda almacenada únicamente en ese dispositivo).
+5. Listo: cada vez que se pulse GUARDAR EN GOOGLE DRIVE, los datos se guardarán en la carpeta GymDS Tracker - Respaldos dentro del Drive de esa persona.
 
 Instalación en pantalla de inicio (Android / Tablet)
-Abrir la URL publicada de GitHub Pages en Google Chrome.
-
-Tocar el menú ⋮ → Añadir a la pantalla principal (o Instalar aplicación).
-
-Para abrir en pantalla completa sin barra de direcciones, asegurarse de que manifest.json esté en la misma raíz que index.html y enlazado en el <head>.
+1. Abrir la URL publicada de GitHub Pages en Google Chrome.
+2. Tocar el menú ⋮ → Añadir a la pantalla principal (o Instalar aplicación).
+3. Para abrir en pantalla completa sin barra de direcciones, asegurarse de que manifest.json esté en la misma raíz que index.html y enlazado en el <head>.
 
 Nota sobre almacenamiento y audio
-Si se borran los datos del sitio en Chrome, se eliminarán los registros locales; conviene usar GUARDAR EN DRIVE o RESPALDO JSON periódicamente.
-
-En tablets y celulares, los navegadores suelen requerir haber tocado la pantalla al menos una vez durante la sesión para permitir que suene la alarma del temporizador.
+  - Si se borran los datos del sitio en Chrome, se eliminarán los registros locales; conviene usar GUARDAR EN DRIVE o RESPALDO JSON periódicamente.
+  - En tablets y celulares, los navegadores suelen requerir haber tocado la pantalla al menos una vez durante la sesión para permitir que suene la alarma del temporizador.
 
